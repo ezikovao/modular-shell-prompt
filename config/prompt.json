@@ -1,0 +1,10 @@
+{
+  "show_path": true,
+  "show_git": true,
+  "show_exit_code": true,
+  "git_detached_sha": true,
+  "path_color": "34",
+  "git_color": "36",
+  "exit_color": "31",
+  "separator": " "
+}
